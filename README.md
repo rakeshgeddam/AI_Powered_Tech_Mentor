@@ -6,7 +6,7 @@ This project is a personalized coding support platform that combines graph-based
 
 The platform adapts to each individual's cognitive patterns and knowledge gaps, offering an intelligent, structured, and practical approach to mastering technical concepts.
 
-
+<img width="1663" height="922" alt="image" src="https://github.com/user-attachments/assets/b864ee9b-3d8b-4eb6-8664-9d8b7c9c9734" />
 
 ## Tech Stack
 
@@ -15,6 +15,8 @@ The platform adapts to each individual's cognitive patterns and knowledge gaps, 
 - **Databases:** Neo4j (graph), PostgreSQL (relational)
 - **AI Models:** Gemini 2.5 Flash, Qwen 30B (via HuggingFace)
 - **Infrastructure:** Docker, AWS/GCP, WebSocket for real-time interaction
+
+
 
 <img width="540" height="545" alt="mermaid-ai-diagram-2025-08-14-135408" src="https://github.com/user-attachments/assets/2f8f0418-7872-488f-9a2a-fe41e9eaa6c5" />
 
@@ -56,7 +58,7 @@ The platform adapts to each individual's cognitive patterns and knowledge gaps, 
 - Design prompts with peer feedback support
 - Scenarios covering scalability, fault tolerance, and database design
 
-<img width="1663" height="922" alt="image" src="https://github.com/user-attachments/assets/b864ee9b-3d8b-4eb6-8664-9d8b7c9c9734" />
+
 
 ### AI-Powered Concept Learning
 
