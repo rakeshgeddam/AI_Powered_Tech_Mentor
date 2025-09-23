@@ -5,8 +5,8 @@
 This project is a personalized coding support platform that combines graph-based learning models with large language models (LLMs) to deliver tailored guidance for developers. It leverages Neo4j for tracking learning progress and concept dependencies, and integrates advanced AI models to generate context-aware explanations, code help, and system design support.
 
 The platform adapts to each individual's cognitive patterns and knowledge gaps, offering an intelligent, structured, and practical approach to mastering technical concepts.
+<img width="1073" height="417" alt="simplified_flow_diagram" src="https://github.com/user-attachments/assets/03c9c1e6-4fcb-4dec-add3-031281e8ef13" />
 
-<img width="1663" height="922" alt="image" src="https://github.com/user-attachments/assets/b864ee9b-3d8b-4eb6-8664-9d8b7c9c9734" />
 
 ## Tech Stack
 
@@ -21,7 +21,7 @@ The platform adapts to each individual's cognitive patterns and knowledge gaps, 
 <img width="540" height="545" alt="mermaid-ai-diagram-2025-08-14-135408" src="https://github.com/user-attachments/assets/2f8f0418-7872-488f-9a2a-fe41e9eaa6c5" />
 
 
-
+<img width="1663" height="922" alt="image" src="https://github.com/user-attachments/assets/b864ee9b-3d8b-4eb6-8664-9d8b7c9c9734" />
 
 ## Core Features
 
@@ -42,7 +42,7 @@ The platform adapts to each individual's cognitive patterns and knowledge gaps, 
 - Algorithms for personalized learning path recommendations
 
 
-<img width="1073" height="417" alt="simplified_flow_diagram" src="https://github.com/user-attachments/assets/03c9c1e6-4fcb-4dec-add3-031281e8ef13" />
+
 
 
 
