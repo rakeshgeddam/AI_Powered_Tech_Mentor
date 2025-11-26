@@ -1,0 +1,26 @@
+[
+    {
+        "topic": "React Hooks",
+        "mastery": "intermediate",
+        "prerequisites": [
+            "JavaScript fundamentals",
+            "ES6"
+        ]
+    },
+    {
+        "topic": "GraphQL",
+        "mastery": "beginner",
+        "prerequisites": [
+            "HTTP",
+            "REST APIs"
+        ]
+    },
+    {
+        "topic": "Docker",
+        "mastery": "advanced",
+        "prerequisites": [
+            "Linux basics",
+            "Virtualization"
+        ]
+    }
+]
