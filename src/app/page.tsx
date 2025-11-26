@@ -22,6 +22,7 @@ import type { FC, ReactNode } from 'react';
 import Autoplay from 'embla-carousel-autoplay';
 import * as React from 'react';
 import Image from 'next/image';
+import heroImage from '@/lib/img.jpg';
 import {
   Card,
   CardContent,
@@ -158,17 +159,25 @@ export default function LandingPage() {
               />
               <div className="mt-8 flex justify-center gap-4 lg:justify-start">
                 <Button asChild size="lg">
-                  <Link href="/overview">Start Learning Now</Link>
+                  <Link href="/learning-hub">Start Learning Now</Link>
                 </Button>
-                <Button asChild size="lg" variant="outline">
-                  <Link href="/journey">Explore Features</Link>
+                <Button
+                  size="lg"
+                  variant="outline"
+                  onClick={() => {
+                    document
+                      .getElementById('features-section')
+                      ?.scrollIntoView({ behavior: 'smooth' });
+                  }}
+                >
+                  Explore Features
                 </Button>
               </div>
             </div>
 
             <div className="relative h-64 w-full lg:h-96">
               <Image
-                src="https://placehold.co/600x400.png"
+                src={heroImage}
                 alt="Students learning with joy"
                 fill
                 className="rounded-xl object-cover shadow-2xl"
@@ -180,7 +189,7 @@ export default function LandingPage() {
       </section>
 
       {/* Features Carousel Section */}
-      <section>
+      <section id="features-section">
         <Carousel
           plugins={[plugin.current]}
           className="w-full"

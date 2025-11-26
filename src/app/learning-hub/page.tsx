@@ -16,6 +16,7 @@ import { ScrollArea } from '@/components/ui/scroll-area';
 import { Badge } from '@/components/ui/badge';
 import { AlertCircle } from 'lucide-react';
 import { Card, CardContent } from '@/components/ui/card';
+import LearningHubSearch from '@/components/LearningHubSearch';
 
 // Placeholder data for prerequisites
 const prerequisites = [
@@ -66,12 +67,12 @@ export default function LearningHubPage() {
                 contact the Hugging Face API to get the content for "
                 {currentTopic}".
               </p>
-              
+
               <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed non risus. Suspendisse lectus tortor, dignissim sit amet, adipiscing nec, ultricies sed, dolor. Cras elementum ultrices diam. Maecenas ligula massa, varius a, semper congue, euismod non, mi. Proin porttitor, orci nec nonummy molestie, enim est eleifend mi, non fermentum diam nisl sit amet erat. Duis semper. Duis arcu massa, scelerisque vitae, consequat in, pretium a, enim. Pellentesque congue. Ut in risus volutpat libero pharetra tempor. Cras vestibulum bibendum augue. Praesent egestas leo in pede. Praesent blandit odio eu enim. Pellentesque sed dui ut augue blandit sodales. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Aliquam nibh.</p>
-              
+
               <pre>
                 <code>
-{`// Example code block
+                  {`// Example code block
 function exampleAlgorithm(arr) {
   if (arr.length <= 1) {
     return arr;
@@ -85,6 +86,7 @@ function exampleAlgorithm(arr) {
               <p>Curabitur sit amet magna quam. Praesent in libero vel turpis pellentesque egestas sit amet vel nunc. Nunc lobortis dui neque, quis viverra enim auctor eget. Sed quis nibh laoreet, sodales libero vitae, scelerisque turpis. Integer eget ex vitae sapien efficitur faucibus. Curabitur vitae purus ac turpis euismod sinon.</p>
 
             </div>
+            <LearningHubSearch />
           </ScrollArea>
         </ResizablePanel>
         <ResizableHandle withHandle />
